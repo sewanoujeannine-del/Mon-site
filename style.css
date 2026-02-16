@@ -1,0 +1,119 @@
+/* style.css */
+
+/* Police principale */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+  }
+  .background-image {
+    background-image: url('/images/ze.jpg'); /* adapte le chemin si besoin */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* effet défilement fluide */
+  }
+  
+  
+  /* Navbar */
+  .navbar-brand {
+    color: #ffc107 !important;
+  }
+  
+  .navbar-nav .nav-link {
+    color: #ddd !important;
+    transition: color 0.3s;
+  }
+  
+  .navbar-nav .nav-link.active,
+  .navbar-nav .nav-link:hover {
+    color: #ffc107 !important;
+  }
+  
+  /* Header Hero */
+  header {
+    position: relative;
+    color: #fff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  }
+  
+  /* Boutons */
+  .btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    transition: background-color 0.3s;
+  }
+  
+  .btn-warning:hover {
+    background-color: #e0a800;
+    border-color: #d39e00;
+  }
+  
+  /* Cards voitures */
+  .card {
+    border: none;
+    border-radius: 1rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-color: #fff;
+  }
+  
+  .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card-img-top {
+    height: 220px;
+    object-fit: cover;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+  }
+  
+  /* Témoignages */
+  .testimonial-text {
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #555;
+    min-height: 100px;
+  }
+  
+  .testimonial-card {
+    background-color: #fff;
+    border-radius: 10rem;
+    padding: 2rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  }
+  
+  .testimonial-client-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ffc107;
+  }
+  
+  /* Footer */
+  footer {
+    background-color: #212529;
+    color: #aaa;
+    font-size: 0.9rem;
+  }
+  
+  /* Responsive tweaks */
+  @media (max-width: 767px) {
+    .card-img-top {
+      height: 180px;
+    }
+  }
+  .oo{
+    color: #e0a800;
+  }
+  body {
+    background: url('images/ze.jpg') no-repeat center center fixed;
+    background-size: cover;
+    background-attachment: fixed;
+  }
+  
+  
+  
+  

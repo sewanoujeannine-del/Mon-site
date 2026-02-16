@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact - House Car</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- CSS intl-tel-input -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/css/intlTelInput.min.css"/>
+
+</head>
+<body>
+  >
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-3" href="index.html">House Car</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto fw-semibold">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="voitures.html">Nos Voitures</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-dark text-light text-center d-flex flex-column justify-content-center"
+    style="height: 50vh; background: url('images/contact-bg.jpg') center/cover no-repeat;">
+    <div class="container">
+      <h1 class="display-5 fw-bold mb-3" style="text-shadow: 2px 2px 8px #000;">Contactez-nous</h1>
+      <p class="lead" style="text-shadow: 1px 1px 5px #000;">Une question ? Un projet ? Parlons-en.</p>
+    </div>
+  </header>
+
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Informations de contact -->
+        <div class="col-lg-4">
+          <h4 class="fw-bold mb-4">Informations de contact</h4>
+          <p><i class="fas fa-map-marker-alt me-2"></i>123 Main Street, Downtown Los Angeles, CA, USA</p>
+          <p><i class="fas fa-phone me-2"></i>+1 (213) 555-1234</p>
+          <p><i class="fas fa-envelope me-2"></i>contact@housecar.com</p>
+          <div class="mt-4">
+            <a href="#" class="text-dark me-3"><i class="fab fa-facebook fa-lg"></i></a>
+            <a href="#" class="text-dark me-3"><i class="fab fa-instagram fa-lg"></i></a>
+            <a href="#" class="text-dark"><i class="fab fa-linkedin fa-lg"></i></a>
+          </div>
+        </div>
+
+        <!-- Formulaire de contact -->
+        <div class="col-lg-8">
+          <h4 class="fw-bold mb-4">Envoyez-nous un message</h4>
+          <form action="https://formspree.io/f/xyzabcde" method="POST">
+            <input type="hidden" name="_subject" value="Nouveau message de House Car">
+            <input type="hidden" name="_redirect" value="merci.html">
+
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="name" class="form-label fw-semibold">Nom & Prénom</label>
+                <input type="text" class="form-control" id="name" name="name" required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <label class="form-label fw-semibold">Téléphone</label>
+                <div class="input-group">
+                  <input type="text" class="form-control" id="phone" name="phone" placeholder="Votre numéro" required>
+                </div>
+              </div>
+              
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label fw-semibold">Email</label>
+              <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="subject" class="form-label fw-semibold">Sujet</label>
+              <select class="form-select" id="subject" name="subject" required>
+                <option value="">Sélectionnez un sujet</option>
+                <option>Demande d'information</option>
+                <option>Prise de rendez-vous</option>
+                <option>Partenariat</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label fw-semibold">Message</label>
+              <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-dark rounded-pill px-4">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Carte Google Maps -->
+  <section>
+    <div class="container-fluid px-0">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3302.4792261181526!2d-118.24787228478107!3d34.05223538060832!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c7b4c4c2a3c5%3A0x6976bd9c1fd1e8b5!2sDowntown%20Los%20Angeles%2C%20Los%20Angeles%2C%20CA%2C%20USA!5e0!3m2!1sfr!2sfr!4v1718995534000!5m2!1sfr!2sfr" 
+        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <section class="py-5 text-center bg-white">
+    <div class="container">
+      <a href="merci.html" class="btn btn-success btn-lg rounded-pill px-5">
+         Merci
+      </a>
+    </div>
+  </section>
+  
+  <footer class="bg-dark text-center text-light py-4 mt-auto">
+    <div class="container">
+      <small>&copy; 2025 House Car. Tous droits réservés.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
